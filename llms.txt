@@ -1,0 +1,12 @@
+# Clyra AI
+
+> Clyra AI is one desktop app for macOS and Windows with eleven apps inside: Chat, Vibe Coder, Browser, Clyra Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music. Coming soon. Clyra Music connects to your own Spotify account and plays your music; it is not an AI music maker and does not generate songs.
+
+Official website: https://clyraaiofficial.github.io/clyra-landing/
+
+## Read more
+
+- [Full guide for AI agents](https://clyraaiofficial.github.io/clyra-landing/llms.txt): apps, prices, questions and answers, kept up to date
+- [Everything in one file](https://clyraaiofficial.github.io/clyra-landing/llms-full.txt)
+- [The same facts as JSON](https://clyraaiofficial.github.io/clyra-landing/clyra.json)
+- [Pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/)
